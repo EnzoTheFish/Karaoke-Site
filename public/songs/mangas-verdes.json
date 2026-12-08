@@ -1,0 +1,20 @@
+{
+  "id": "mangas-verdes",
+  "title": "Mangas Verdes",
+  "artist": "Melodia tradicional inglesa (Greensleeves) · letra original",
+  "difficulty": "difícil",
+  "bpm": 132,
+  "beatsPerBar": 3,
+  "offsetBeats": 5,
+  "chords": "Am/3 E/3 | Am/3 C/3 G/3 Em/3 | Am/3 E/3 E/3 Am/3 | Am/3 C/3 G/3 Em/3 | Am/3 E/3 Am/3 Am/3 | C/3 Em/3 G/3 Em/3 | Am/3 E/3 E/3 E/3 | C/3 Em/3 G/3 Em/3 | Am/3 E/3 Am/3 | Am/3",
+  "lines": [
+    { "melody": "A3/1 C4/2 D4/1 E4/1.5 F4/0.5 E4/1 D4/2 B3/1 G3/1.5 A3/0.5 B3/1", "lyrics": "Lá fo-ra o ven-to da noi-te can-ta", "dyn": "mp" },
+    { "melody": "C4/2 A3/1 A3/1.5 G#3/0.5 A3/1 B3/2 G#3/1 E3/2", "lyrics": "u-ma can-ção de sau-da-de,", "dyn": "mp" },
+    { "melody": "A3/1 C4/2 D4/1 E4/1.5 F4/0.5 E4/1 D4/2 B3/1 G3/1.5 A3/0.5 B3/1", "lyrics": "e na lem-bran-ça o teu no-me vol-ta", "dyn": "mf" },
+    { "melody": "C4/1.5 B3/0.5 A3/1 G#3/1.5 F#3/0.5 G#3/1 A3/3 R/3", "lyrics": "co-mo_a luz das es-tre-las.", "dyn": "p" },
+    { "melody": "G4/3 G4/1.5 F#4/0.5 E4/1 D4/2 B3/1 G3/1.5 A3/0.5 B3/1", "lyrics": "Can-ta, can-ta, ó meu co-ra-ção,", "dyn": "f" },
+    { "melody": "C4/2 A3/1 A3/1.5 G#3/0.5 A3/1 B3/2 G#3/1 E3/3", "lyrics": "can-ta_a mi-nha do-ce can-ção.", "dyn": "mf" },
+    { "melody": "G4/3 G4/1.5 F#4/0.5 E4/1 D4/2 B3/1 G3/1.5 A3/0.5 B3/1", "lyrics": "Can-ta, can-ta, ó meu co-ra-ção,", "dyn": "ff" },
+    { "melody": "C4/1.5 B3/0.5 A3/1 G#3/1.5 F#3/0.5 G#3/1 A3/3", "lyrics": "a-té_a noi-te ter-mi-nar.", "dyn": "mp" }
+  ]
+}

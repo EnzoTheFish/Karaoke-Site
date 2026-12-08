@@ -1,0 +1,20 @@
+{
+  "id": "sinos-de-inverno",
+  "title": "Sinos de Inverno",
+  "artist": "Melodia de J. Pierpont (1857) · letra original",
+  "difficulty": "médio",
+  "bpm": 120,
+  "beatsPerBar": 4,
+  "offsetBeats": 8,
+  "chords": "C/4 G/4 | C/4 C/4 C/4 C/4 F/4 C/4 D7/4 G/4 | C/4 C/4 C/4 C/4 F/4 C/4 G/4 C/4 | C/4",
+  "lines": [
+    { "melody": "E4/1 E4/1 E4/2 E4/1 E4/1 E4/2", "lyrics": "Tim, tim, tim! Tlim, tlim, tlim!", "dyn": "mf" },
+    { "melody": "E4/1 G4/1 C4/1.5 D4/0.5 E4/4", "lyrics": "Ne-va lá fo-ra!", "dyn": "mf" },
+    { "melody": "F4/1 F4/1 F4/1.5 F4/0.5 F4/1 E4/1 E4/1 E4/0.5 E4/0.5", "lyrics": "To-do mun-do na ro-da can-ta", "dyn": "f" },
+    { "melody": "E4/1 D4/1 D4/1 E4/1 D4/2 G4/2", "lyrics": "u-ma can-ção de luz.", "dyn": "mp" },
+    { "melody": "E4/1 E4/1 E4/2 E4/1 E4/1 E4/2", "lyrics": "Tim, tim, tim! Tlim, tlim, tlim!", "dyn": "f" },
+    { "melody": "E4/1 G4/1 C4/1.5 D4/0.5 E4/4", "lyrics": "Ne-va lá fo-ra!", "dyn": "f" },
+    { "melody": "F4/1 F4/1 F4/1.5 F4/0.5 F4/1 E4/1 E4/1 E4/0.5 E4/0.5", "lyrics": "Bri-lha_a ci-da-de to-da_a-ce-sa", "dyn": "f" },
+    { "melody": "G4/1 G4/1 F4/1 D4/1 C4/4", "lyrics": "no fim do a-no!", "dyn": "ff" }
+  ]
+}

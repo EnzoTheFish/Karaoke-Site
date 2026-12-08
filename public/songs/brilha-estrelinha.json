@@ -1,0 +1,18 @@
+{
+  "id": "brilha-estrelinha",
+  "title": "Brilha, Estrelinha",
+  "artist": "Melodia tradicional · letra original",
+  "difficulty": "fácil",
+  "bpm": 96,
+  "beatsPerBar": 4,
+  "offsetBeats": 8,
+  "chords": "C/4 G/4 | C/4 F/2 C/2 | F/2 C/2 G/2 C/2 | C/2 F/2 C/2 G/2 | C/2 F/2 C/2 G/2 | C/4 F/2 C/2 | F/2 C/2 G/2 C/2 | C/4",
+  "lines": [
+    { "melody": "C4/1 C4/1 G4/1 G4/1 A4/1 A4/1 G4/2", "lyrics": "Bri-lha, bri-lha_es-tre-li-nha,", "dyn": "mf" },
+    { "melody": "F4/1 F4/1 E4/1 E4/1 D4/1 D4/1 C4/2", "lyrics": "lá no céu a cin-ti-lar.", "dyn": "mf" },
+    { "melody": "G4/1 G4/1 F4/1 F4/1 E4/1 E4/1 D4/2", "lyrics": "Pe-que-ni-na_e so-zi-nha,", "dyn": "mp" },
+    { "melody": "G4/1 G4/1 F4/1 F4/1 E4/1 E4/1 D4/2", "lyrics": "faz a noi-te cla-re-ar.", "dyn": "mp" },
+    { "melody": "C4/1 C4/1 G4/1 G4/1 A4/1 A4/1 G4/2", "lyrics": "Bri-lha, bri-lha_es-tre-li-nha,", "dyn": "f" },
+    { "melody": "F4/1 F4/1 E4/1 E4/1 D4/1 D4/1 C4/2", "lyrics": "vem co-mi-go_a-qui can-tar!", "dyn": "f" }
+  ]
+}

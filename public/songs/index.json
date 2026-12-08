@@ -1,0 +1,67 @@
+[
+  {
+    "id": "brilha-estrelinha",
+    "title": "Brilha, Estrelinha",
+    "artist": "Melodia tradicional · letra original",
+    "difficulty": "fácil",
+    "duration": 37.5,
+    "bpm": 96,
+    "notes": 42,
+    "range": {
+      "minMidi": 60,
+      "maxMidi": 69
+    }
+  },
+  {
+    "id": "sino-da-manha",
+    "title": "Sino da Manhã",
+    "artist": "Melodia tradicional (Frère Jacques) · letra original",
+    "difficulty": "fácil",
+    "duration": 42.2,
+    "bpm": 108,
+    "notes": 64,
+    "range": {
+      "minMidi": 55,
+      "maxMidi": 69
+    }
+  },
+  {
+    "id": "ode-alegria",
+    "title": "Ode à Alegria",
+    "artist": "Melodia de L. van Beethoven · letra original",
+    "difficulty": "médio",
+    "duration": 41.5,
+    "bpm": 110,
+    "notes": 62,
+    "range": {
+      "minMidi": 55,
+      "maxMidi": 67
+    }
+  },
+  {
+    "id": "sinos-de-inverno",
+    "title": "Sinos de Inverno",
+    "artist": "Melodia de J. Pierpont (1857) · letra original",
+    "difficulty": "médio",
+    "duration": 38,
+    "bpm": 120,
+    "notes": 51,
+    "range": {
+      "minMidi": 60,
+      "maxMidi": 67
+    }
+  },
+  {
+    "id": "mangas-verdes",
+    "title": "Mangas Verdes",
+    "artist": "Melodia tradicional inglesa (Greensleeves) · letra original",
+    "difficulty": "difícil",
+    "duration": 46.4,
+    "bpm": 132,
+    "notes": 70,
+    "range": {
+      "minMidi": 52,
+      "maxMidi": 67
+    }
+  }
+]

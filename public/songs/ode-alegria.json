@@ -1,0 +1,20 @@
+{
+  "id": "ode-alegria",
+  "title": "Ode à Alegria",
+  "artist": "Melodia de L. van Beethoven · letra original",
+  "difficulty": "médio",
+  "bpm": 110,
+  "beatsPerBar": 4,
+  "offsetBeats": 8,
+  "chords": "C/4 G/4 | C/4 G/4 C/4 G/4 | C/4 G/4 C/4 G/2 C/2 | G/2 C/2 G/2 C/2 G/4 C/2 G/2 | C/4 G/4 C/4 G/2 C/2 | C/4",
+  "lines": [
+    { "melody": "E4/1 E4/1 F4/1 G4/1 G4/1 F4/1 E4/1 D4/1", "lyrics": "Can-ta, can-ta, mi-nha gen-te,", "dyn": "mf" },
+    { "melody": "C4/1 C4/1 D4/1 E4/1 E4/1.5 D4/0.5 D4/2", "lyrics": "ve-nha jun-to ce-le-brar.", "dyn": "mf" },
+    { "melody": "E4/1 E4/1 F4/1 G4/1 G4/1 F4/1 E4/1 D4/1", "lyrics": "U-ma voz e mil a-mi-gos,", "dyn": "mp" },
+    { "melody": "C4/1 C4/1 D4/1 E4/1 D4/1.5 C4/0.5 C4/2", "lyrics": "to-dos jun-tos a can-tar.", "dyn": "mp" },
+    { "melody": "D4/1 D4/1 E4/1 C4/1 D4/1 E4/0.5 F4/0.5 E4/1 C4/1", "lyrics": "Vem, ba-te_o pé e ba-te_a pal-ma,", "dyn": "f" },
+    { "melody": "D4/1 E4/0.5 F4/0.5 E4/1 D4/1 C4/1 D4/1 G3/2", "lyrics": "sol-ta_a voz, dei-xa_o co-ra-ção!", "dyn": "f" },
+    { "melody": "E4/1 E4/1 F4/1 G4/1 G4/1 F4/1 E4/1 D4/1", "lyrics": "Can-ta, can-ta, mi-nha gen-te,", "dyn": "ff" },
+    { "melody": "C4/1 C4/1 D4/1 E4/1 D4/1.5 C4/0.5 C4/2", "lyrics": "nes-ta noi-te de lu-ar!", "dyn": "f" }
+  ]
+}

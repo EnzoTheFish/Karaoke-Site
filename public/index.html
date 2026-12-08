@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10101b" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+    <title>Canta Junto · Sua voz tem companhia</title>
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="Canta Junto, início"
+        ><span class="brand-icon">♫</span> canta<span>junto</span
+        ><small>AO VIVO</small></a
+      >
+      <div class="connection">
+        <i id="connection-dot"></i><span id="connection-label">Conectando</span>
+      </div>
+    </header>
+    <div id="reconnecting" class="banner" hidden>
+      Conexão interrompida. Reconectando…
+    </div>
+    <main>
+      <section id="home" class="screen home">
+        <div class="hero">
+          <div class="eyebrow">
+            <span class="live-dot"></span> O PALCO É DE VOCÊS
+          </div>
+          <h1>Solte a voz.<br />Junte sua <em>galera.</em></h1>
+          <p>
+            Transforme qualquer lugar em um karaokê.<br />
+            Cante em tempo real, acerte as notas e divida o palco.
+          </p>
+          <div class="hero-tags">
+            <span>↗ Até 8 vozes</span><span>♪ Pontuação em tempo real</span
+            ><span>◎ Direto no navegador</span>
+          </div>
+          <div class="stage-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <span class="music-note">♪</span>
+            <div class="wave">
+              <b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b
+              ><b></b><b></b><b></b><b></b><b></b><b></b>
+            </div>
+            <span class="art-label">BOAS VOZES. ÓTIMAS COMPANHIAS.</span>
+          </div>
+        </div>
+        <div class="entry-card panel">
+          <span class="step">01 / ENTRE NO RITMO</span>
+          <h2>Seu próximo show<br />começa aqui.</h2>
+          <label for="name">Como podemos te chamar?</label
+          ><input
+            id="name"
+            maxlength="20"
+            autocomplete="nickname"
+            placeholder="Seu nome de palco"
+          /><button id="create" class="primary">
+            Criar uma sala <span>↗</span>
+          </button>
+          <div class="divider">ou junte-se à galera</div>
+          <label for="code">Código da sala</label>
+          <div class="join-row">
+            <input
+              id="code"
+              maxlength="5"
+              placeholder="ABCDE"
+              autocomplete="off"
+              aria-label="Código da sala"
+            /><button id="join" class="secondary">Entrar →</button>
+          </div>
+          <p class="hint">
+            🎙 Use fones de ouvido para cantar melhor.<br />Seu microfone só é
+            ativado quando você permitir.
+          </p>
+        </div>
+        <div class="home-footer">
+          <span>Sem instalar. Sem complicar. Só cantar.</span
+          ><span>Feito para desafinar juntos. ✦</span>
+        </div>
+      </section>
+      <section id="lobby" class="screen" hidden>
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">BASTIDORES</div>
+            <h1>Todo mundo pronto?</h1>
+            <p>Escolha a música, ajuste o microfone e aqueça a voz.</p>
+          </div>
+          <button class="ghost leave">Sair da sala ↗</button>
+        </div>
+        <div class="lobby-grid">
+          <aside>
+            <div class="panel room-panel">
+              <span class="step">CONVIDE SUA GALERA</span
+              ><button id="copy-code" title="Copiar código da sala">
+                <span id="room-code">ABCDE</span> <small>⧉</small></button
+              ><button id="copy-link" class="secondary full">
+                Copiar link de convite ↗
+              </button>
+              <div class="panel-title">
+                <h3>No palco</h3>
+                <span id="player-count">1 / 8</span>
+              </div>
+              <ul id="players" class="players"></ul>
+              <p id="host-message" class="hint"></p>
+            </div>
+            <div class="panel chat-panel">
+              <h3>Conversa de camarim <span>✦</span></h3>
+              <div id="messages" role="log" aria-live="polite"></div>
+              <form id="chat-form">
+                <input
+                  id="chat"
+                  maxlength="200"
+                  placeholder="Mande um oi…"
+                  aria-label="Mensagem no chat"
+                /><button aria-label="Enviar mensagem">↑</button>
+              </form>
+            </div>
+          </aside>
+          <div>
+            <div class="panel music-panel">
+              <div class="panel-title">
+                <div>
+                  <span class="step">02 / ESCOLHA O REPERTÓRIO</span>
+                  <h2>Qual vai ser o hit?</h2>
+                </div>
+                <span class="tag">♪ BIBLIOTECA</span>
+              </div>
+              <div id="songs" class="songs"></div>
+              <button id="open-upload" class="upload" type="button">
+                <span>＋</span
+                ><span
+                  ><strong>Enviar música própria</strong
+                  ><small
+                    >Seu áudio, sua letra e um palco para a galera</small
+                  ></span
+                ><span class="upload-arrow">↗</span>
+              </button>
+              <p id="upload-status" class="hint" aria-live="polite"></p>
+            </div>
+            <div class="panel soundcheck">
+              <div class="sound-icon">🎙</div>
+              <div>
+                <h3>Um, dois… testando!</h3>
+                <p>Prepare seu microfone antes de entrar no palco.</p>
+              </div>
+              <button id="open-mic" class="secondary">Testar microfone</button>
+            </div>
+            <div class="lobby-actions">
+              <div id="selected-song" class="hint">
+                Escolha uma música para começar.
+              </div>
+              <button id="ready" class="secondary">Estou pronto ✓</button
+              ><button id="start" class="primary">Começar show ↗</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="mic" class="screen narrow" hidden>
+        <div class="eyebrow">PASSAGEM DE SOM</div>
+        <h1>Encontre sua voz.</h1>
+        <p>
+          Use fones de ouvido, fique em um lugar tranquilo e permita o
+          microfone.
+        </p>
+        <div class="panel mic-panel">
+          <div class="mic-orb">🎙</div>
+          <h2 id="mic-note">Vamos testar?</h2>
+          <p id="mic-status">Clique abaixo para ativar o microfone.</p>
+          <div class="meter"><div id="mic-level"></div></div>
+          <div class="meter-labels">
+            <span>Silêncio</span><span id="mic-db">−100 dB</span
+            ><span>Forte</span>
+          </div>
+          <button id="enable-mic" class="primary">
+            Ativar e calibrar microfone</button
+          ><button id="back-lobby" class="ghost">← Voltar ao lobby</button>
+        </div>
+      </section>
+      <section id="game" class="screen" hidden>
+        <div class="game-heading">
+          <div>
+            <div class="eyebrow">AGORA NO PALCO</div>
+            <h2 id="game-title">Sua música</h2>
+            <p id="game-artist"></p>
+          </div>
+          <div class="game-stats">
+            <div><small>PONTOS</small><strong id="score">0</strong></div>
+            <div>
+              <small>COMBO</small><strong id="combo">0<span>×</span></strong>
+            </div>
+            <div>
+              <small>PRECISÃO</small
+              ><strong id="accuracy">0<span>%</span></strong>
+            </div>
+          </div>
+        </div>
+        <ol
+          id="compact-scores"
+          class="compact-scores"
+          aria-label="Placar ao vivo: três primeiros e você"
+        ></ol>
+        <div class="game-grid">
+          <div>
+            <div class="track-panel">
+              <div class="track-top">
+                <span>♪ SIGA AS NOTAS · USE FONES DE OUVIDO</span
+                ><span id="game-time">0:00</span>
+              </div>
+              <canvas
+                id="pitch-canvas"
+                aria-label="Pista de tons: notas alvo e vozes dos jogadores"
+              ></canvas>
+              <div id="countdown" aria-live="assertive"></div>
+              <div id="judgement" aria-live="polite"></div>
+              <div class="track-bottom">
+                <span><i class="legend-dot"></i>Sua voz</span>
+                <div class="mini-meter"><div id="game-level"></div></div>
+                <span id="game-db">−100 dB</span>
+              </div>
+              <div id="progress"></div>
+            </div>
+            <div class="lyrics">
+              <div id="lyric-current">Prepare a voz…</div>
+              <p id="lyric-next"></p>
+            </div>
+            <div class="game-controls">
+              <label
+                >Trilha
+                <input
+                  id="backing"
+                  type="range"
+                  min="0"
+                  max="1"
+                  step=".05"
+                  value=".6" /></label
+              ><label
+                >Voz guia
+                <input
+                  id="guide"
+                  type="range"
+                  min="0"
+                  max="1"
+                  step=".05"
+                  value=".5" /></label
+              ><button id="stop-game" class="ghost">
+                Encerrar minha participação
+              </button>
+            </div>
+          </div>
+          <aside class="panel leaderboard">
+            <div class="panel-title">
+              <h3>Placar ao vivo</h3>
+              <span class="live-dot"></span>
+            </div>
+            <ol id="live-scores"></ol>
+            <p class="hint">Cada voz faz parte do show.</p>
+          </aside>
+        </div>
+      </section>
+      <section id="results" class="screen" hidden>
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">QUE SHOW! ✦</div>
+            <h1>Uma salva de palmas.</h1>
+            <p id="result-song"></p>
+          </div>
+          <button id="again" class="primary">Jogar de novo ↗</button>
+        </div>
+        <div class="result-grid">
+          <div class="panel result-personal">
+            <div class="grade" id="grade">S</div>
+            <div>
+              <span class="step">SUA APRESENTAÇÃO</span>
+              <h2 id="result-score">0 pontos</h2>
+              <p id="result-combo"></p>
+            </div>
+            <div id="criteria"></div>
+            <div id="ratings" class="ratings"></div>
+          </div>
+          <div class="panel">
+            <h3>Ranking da sala</h3>
+            <ol id="final-scores" class="ranking"></ol>
+          </div>
+        </div>
+        <div class="panel trace-panel">
+          <div class="panel-title">
+            <h3>Sua voz, nota por nota</h3>
+            <span class="hint">Alvo em roxo · sua voz em verde</span>
+          </div>
+          <canvas
+            id="result-canvas"
+            aria-label="Gráfico de seu tom ao longo da música em comparação às notas alvo"
+          ></canvas>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <span>canta junto</span><span>O importante é fazer parte do refrão.</span
+      ><span>♫</span>
+    </footer>
+    <dialog
+      id="song-upload"
+      class="upload-dialog"
+      aria-labelledby="upload-title"
+    >
+      <div class="upload-dialog-heading">
+        <div>
+          <span class="step">DA SUA PLAYLIST PARA O PALCO</span>
+          <h2 id="upload-title">Uma música com a sua cara.</h2>
+          <p>Traga o áudio e prepare a letra para cantar junto.</p>
+        </div>
+        <button
+          id="close-upload"
+          class="ghost"
+          aria-label="Fechar envio de música"
+        >
+          ✕
+        </button>
+      </div>
+      <form id="song-upload-form">
+        <fieldset id="upload-fields">
+          <section class="upload-step">
+            <h3><span>01</span> Escolha o áudio</h3>
+            <label class="audio-picker" for="audio-file"
+              ><span>♫</span
+              ><span
+                ><strong id="audio-file-name">Escolher arquivo de áudio</strong
+                ><small id="audio-file-meta"
+                  >MP3, WAV ou outro áudio do seu navegador · até 15 MB</small
+                ></span
+              ><span>＋</span
+              ><input
+                id="audio-file"
+                type="file"
+                accept="audio/*"
+                aria-label="Escolher arquivo de áudio"
+            /></label>
+            <div class="metadata-fields">
+              <label for="song-title"
+                >Título<input
+                  id="song-title"
+                  maxlength="120"
+                  placeholder="Nome da música"
+                  required /></label
+              ><label for="song-artist"
+                >Artista<input
+                  id="song-artist"
+                  maxlength="120"
+                  placeholder="Quem canta?"
+                  autocomplete="off"
+              /></label>
+            </div>
+          </section>
+          <section class="upload-step">
+            <h3><span>02</span> Como vamos cantar a letra?</h3>
+            <div
+              class="lyrics-options"
+              role="tablist"
+              aria-label="Origem da letra"
+            >
+              <button
+                id="lyrics-tab-search"
+                type="button"
+                role="tab"
+                aria-controls="lyrics-search"
+                aria-selected="true"
+                data-lyrics-mode="search"
+              >
+                ⌕ Buscar letra</button
+              ><button
+                id="lyrics-tab-paste"
+                type="button"
+                role="tab"
+                aria-controls="lyrics-paste"
+                aria-selected="false"
+                tabindex="-1"
+                data-lyrics-mode="paste"
+              >
+                ≡ Colar letra</button
+              ><button
+                id="lyrics-tab-none"
+                type="button"
+                role="tab"
+                aria-controls="lyrics-none"
+                aria-selected="false"
+                tabindex="-1"
+                data-lyrics-mode="none"
+              >
+                ♪ Sem letra
+              </button>
+            </div>
+            <div
+              id="lyrics-search"
+              class="lyrics-option-panel"
+              role="tabpanel"
+              aria-labelledby="lyrics-tab-search"
+            >
+              <div class="lyrics-search-heading">
+                <p>Encontre a versão certa pelo título e artista acima.</p>
+                <button id="search-lyrics" type="button" class="secondary">
+                  Buscar no LRCLIB ↗
+                </button>
+              </div>
+              <p id="lyrics-search-status" class="hint" role="status">
+                Letras sincronizadas acompanham o tempo da gravação.
+              </p>
+              <div
+                id="lyrics-candidates"
+                class="lyrics-candidates"
+                aria-label="Resultados de letras"
+              ></div>
+              <div id="lyrics-preview" class="lyrics-preview" hidden>
+                <span class="step">UM PEDACINHO DO REFRÃO</span>
+                <p id="lyrics-preview-text"></p>
+              </div>
+            </div>
+            <div
+              id="lyrics-paste"
+              class="lyrics-option-panel"
+              role="tabpanel"
+              aria-labelledby="lyrics-tab-paste"
+              hidden
+            >
+              <label for="lyrics-text"
+                >Cole a letra completa ou uma letra com horários (LRC).</label
+              ><textarea
+                id="lyrics-text"
+                maxlength="20000"
+                rows="6"
+                placeholder="[00:12.50] A primeira linha da canção&#10;[00:17.00] E a galera canta junto…"
+                aria-describedby="lyrics-text-hint"
+              ></textarea>
+              <div class="paste-meta">
+                <span id="lyrics-text-hint"
+                  >Texto simples também funciona. Com horários, a letra fica
+                  mais precisa.</span
+                ><span id="lyrics-char-count">0 / 20.000</span>
+              </div>
+            </div>
+            <div
+              id="lyrics-none"
+              class="lyrics-option-panel no-lyrics"
+              role="tabpanel"
+              aria-labelledby="lyrics-tab-none"
+              hidden
+            >
+              <span>♪</span>
+              <div>
+                <strong>Deixe a melodia falar.</strong>
+                <p>
+                  Vamos detectar as notas do áudio e mostrar ♪ no lugar da
+                  letra. Você ainda pode cantar e pontuar.
+                </p>
+              </div>
+            </div>
+          </section>
+        </fieldset>
+        <section
+          id="analysis-progress"
+          class="analysis-progress"
+          aria-live="polite"
+          hidden
+        >
+          <div>
+            <span id="analysis-stage"
+              >Encontrando a voz e alinhando as notas…</span
+            ><strong id="analysis-percent">0%</strong>
+          </div>
+          <progress
+            id="analysis-bar"
+            value="0"
+            max="100"
+            aria-label="Progresso da análise"
+          ></progress>
+          <p class="hint">
+            Uma música inteira pode levar alguns instantes. Seu palco está sendo
+            preparado.
+          </p>
+        </section>
+        <p id="upload-error" class="upload-error" role="status" hidden></p>
+        <div class="upload-dialog-actions">
+          <p>
+            Use músicas que você pode compartilhar. A letra vem do
+            <a
+              href="https://lrclib.net"
+              target="_blank"
+              rel="noopener noreferrer"
+              >LRCLIB</a
+            >, um banco aberto de letras.
+          </p>
+          <button id="cancel-analysis" type="button" class="secondary" hidden>
+            Cancelar</button
+          ><button id="analyze-song" type="submit" class="primary" disabled>
+            Analisar e usar ↗
+          </button>
+        </div>
+      </form>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script src="/socket.io/socket.io.js"></script>
+    <script type="module" src="/js/app/main.js"></script>
+  </body>
+</html>
